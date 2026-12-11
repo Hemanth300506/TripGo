@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Book Your Private Ride</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚗 TravelGo</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">My Bookings</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="search-box">
+    <h2>Book a Private Car for Your Family</h2>
+
+    <input type="text" placeholder="Pickup Location">
+
+    <input type="text" placeholder="Destination">
+
+    <input type="date">
+
+    <input type="number" placeholder="Passengers">
+
+    <button>Search Vehicles</button>
+</section>
+
+<section class="cars">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?w=800"
+             alt="Sedan">
+
+        <h3>Swift Dzire</h3>
+
+        <p>Seats : 4</p>
+
+        <p>Driver : Ravi Kumar</p>
+
+        <p>Rating ⭐ 4.8</p>
+
+        <p>Fare ₹4500</p>
+
+        <button onclick="book('Swift Dzire')">Book Now</button>
+    </div>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"
+             alt="SUV">
+
+        <h3>Innova Crysta</h3>
+
+        <p>Seats : 7</p>
+
+        <p>Driver : Mahesh</p>
+
+        <p>Rating ⭐ 4.9</p>
+
+        <p>Fare ₹7200</p>
+
+        <button onclick="book('Innova Crysta')">Book Now</button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
